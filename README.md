@@ -3,7 +3,7 @@
 Station pages for the student project *Mehr als Tiere* (IHI Zittau, TU Dresden) at Tierpark Zittau.
 Visitors scan a QR code at a location, read about a hidden ecosystem service, answer a quiz and download a postcard.
 
-Live site: https://mehralstiere.github.io
+Live site: https://mehralstiere.github.io/mehralstiere/ 
 
 ## Where things are
 
