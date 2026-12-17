@@ -19,7 +19,7 @@ Live site: https://mehralstiere.github.io
 Each station has its own folder. The folder name is the web address:
 `station-4/` → https://mehralstiere.github.io/station-4/
 
-## How to change a text (no coding needed)
+## How to change a text
 
 1. Open the file on github.com, for example `station-4/index.html`.
 2. Click the pencil icon (Edit) at the top right.
