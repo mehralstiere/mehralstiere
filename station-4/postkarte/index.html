@@ -1,99 +1,77 @@
 <!DOCTYPE html>
-<html lang="de" data-lang="de">
+<html lang="en" data-lang="en" data-root="../../">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mehr als Tiere · Postkarte vom Waldhang</title>
+  <title>Mehr als Tiere · Postcard, Station 4</title>
+  <meta name="description" content="Mehr als Tiere: Discover the hidden ecosystem services at Tierpark Zittau.">
+  <link rel="preload" href="../../assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../assets/style.css">
 </head>
 <body>
-
-<!--
-  =====================================================================
-  POSTKARTE: STANDORT 4, DER WALDHANG
-  To add or change a postcard: put the image in assets/postcards/
-  and change the src="..." and data-filename="..." of a slide below.
-  =====================================================================
--->
+<div class="page">
 
 <header class="topbar">
-  <span class="brand">
-    <span lang="de">Mehr als Tiere · Standort 4</span>
-    <span lang="en">Mehr als Tiere · Location 4</span>
-  </span>
+  <a class="brand" href="../../" data-keep-lang>Mehr als Tiere</a>
   <div class="lang-switch" role="group" aria-label="Sprache / Language">
-    <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
-    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+    <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
   </div>
 </header>
 
+<!--
+  POSTCARD PAGE, STATION 4
+  To change a postcard: replace the image file in assets/postcards/ with one of the same name
+  (A6 portrait, 1240 x 1748 pixels, JPG). The caption text is next to each picture below.
+-->
+
 <main>
   <section class="section center">
-    <h1>
-      <span lang="de">Deine Postkarte vom Waldhang</span>
-      <span lang="en">Your postcard from the wooded slope</span>
-    </h1>
-    <p lang="de">Wähle ein Motiv und lade es herunter. Du kannst die Postkarte ausdrucken und an Freunde und Familie schicken.</p>
+    <span class="chip" lang="en">Station 4 · Postcard</span>
+    <h1 class="heading" lang="en">Your postcard from Station 4</h1>
     <p lang="en">Pick a design and download it. You can print the postcard and send it to friends and family.</p>
   </section>
 
+  <div style="height: 24px"></div>
   <div class="carousel">
-    <div class="slides" data-slides>
+    <div data-slides>
       <figure class="slide">
-        <img src="../../assets/postcards/waldhang-1.jpg" data-filename="mehr-als-tiere-waldhang-1.jpg"
-             alt="Postkarte 1: gemalter Waldhang als Briefmarke" data-alt-de="Postkarte 1: gemalter Waldhang als Briefmarke"
-             data-alt-en="Postcard 1: painted wooded slope as a stamp">
-        <figcaption><span lang="de">Motiv 1: Briefmarke</span><span lang="en">Design 1: Stamp</span></figcaption>
+        <img src="../../assets/postcards/station-4-1.jpg" data-filename="mehr-als-tiere-station-4-1.jpg" alt="Postcard design 1 from Station 4" data-alt-en="Postcard design 1 from Station 4">
+        <figcaption lang="en">Design 1 of 3: Design 1</figcaption>
       </figure>
-      <figure class="slide">
-        <img src="../../assets/postcards/waldhang-2.jpg" data-filename="mehr-als-tiere-waldhang-2.jpg"
-             alt="Postkarte 2: Foto vom Waldhang" data-alt-de="Postkarte 2: Foto vom Waldhang"
-             data-alt-en="Postcard 2: photo of the wooded slope">
-        <figcaption><span lang="de">Motiv 2: Foto</span><span lang="en">Design 2: Photo</span></figcaption>
+      <figure class="slide" hidden>
+        <img src="../../assets/postcards/station-4-2.jpg" data-filename="mehr-als-tiere-station-4-2.jpg" alt="Postcard design 2 from Station 4" data-alt-en="Postcard design 2 from Station 4">
+        <figcaption lang="en">Design 2 of 3: Design 2</figcaption>
       </figure>
-      <figure class="slide">
-        <img src="../../assets/postcards/waldhang-3.jpg" data-filename="mehr-als-tiere-waldhang-3.jpg"
-             alt="Postkarte 3: gemalter Waldhang" data-alt-de="Postkarte 3: gemalter Waldhang"
-             data-alt-en="Postcard 3: painted wooded slope">
-        <figcaption><span lang="de">Motiv 3: Gemälde</span><span lang="en">Design 3: Painting</span></figcaption>
+      <figure class="slide" hidden>
+        <img src="../../assets/postcards/station-4-3.jpg" data-filename="mehr-als-tiere-station-4-3.jpg" alt="Postcard design 3 from Station 4" data-alt-en="Postcard design 3 from Station 4">
+        <figcaption lang="en">Design 3 of 3: Design 3</figcaption>
       </figure>
     </div>
-
     <div class="carousel-nav">
-      <button type="button" class="arrow" data-prev aria-label="Zurück / Previous">‹</button>
-      <div class="dots"><span class="active"></span><span></span><span></span></div>
-      <button type="button" class="arrow" data-next aria-label="Weiter / Next">›</button>
+      <button type="button" data-prev aria-label="Previous design"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+      <div class="dots" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+      <button type="button" data-next aria-label="Next design"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
     </div>
   </div>
 
-  <section class="section center">
-    <a class="button" href="../../assets/postcards/waldhang-1.jpg" download data-download>
-      <span lang="de">Diese Postkarte herunterladen</span>
-      <span lang="en">Download this postcard</span>
-    </a>
-    <p class="hint" lang="de">Klappt der Download nicht? Halte das Bild gedrückt und wähle „Bild sichern“.</p>
-    <p class="hint" lang="en">Download not working? Press and hold the image and choose "Save image".</p>
+  <section class="section center" style="gap: 12px">
+    <a class="button wide" href="../../assets/postcards/station-4-1.jpg" download data-download><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg><span lang="en">Download this postcard</span></a>
+    <p class="caption" lang="en">Download not working? Press and hold the image and choose “Save image”.</p>
   </section>
 
-  <section class="section">
-    <div class="links">
-      <a href="../" data-keep-lang>
-        <span lang="de">Zurück zum Waldhang</span>
-        <span lang="en">Back to the wooded slope</span>
-      </a>
-      <a href="#" data-link="site1">
-        <span lang="de">Nächste Station finden</span>
-        <span lang="en">Find the next location</span>
-      </a>
-    </div>
-  </section>
+  <nav class="nav-links">
+    <a class="back" href="../" data-keep-lang><span class="arrow" aria-hidden="true">←</span><span lang="en">Back to the station</span></a>
+    <a href="../../" data-keep-lang><span lang="en">Discover other stations</span><span class="arrow" aria-hidden="true">→</span></a>
+  </nav>
 </main>
 
 <footer>
-  <span lang="de">Mehr als Tiere · Ein Studierendenprojekt am IHI Zittau der TU Dresden für den Tierpark Zittau</span>
-  <span lang="en">Mehr als Tiere · A student project at IHI Zittau, TU Dresden, for Tierpark Zittau</span>
+  <p lang="en">Mehr als Tiere · A student project at IHI Zittau, TU Dresden, for Tierpark Zittau</p>
 </footer>
 
+</div>
 <script src="../../assets/station.js"></script>
 </body>
 </html>

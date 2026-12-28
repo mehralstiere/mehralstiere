@@ -1,58 +1,89 @@
 <!DOCTYPE html>
-<html lang="de" data-lang="de">
+<html lang="en" data-lang="en" data-root="./">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mehr als Tiere · Tierpark Zittau</title>
-  <meta name="description" content="Mehr als Tiere: Entdecke die versteckten Ökosystemleistungen im Tierpark Zittau.">
-  <link rel="stylesheet" href="assets/style.css">
+  <title>Mehr als Tiere · Discover the stations</title>
+  <meta name="description" content="Mehr als Tiere: Discover the hidden ecosystem services at Tierpark Zittau.">
+  <link rel="preload" href="./assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
+<div class="page">
 
 <header class="topbar">
-  <span class="brand">Mehr als Tiere</span>
+  <a class="brand" href="./" data-keep-lang>Mehr als Tiere</a>
   <div class="lang-switch" role="group" aria-label="Sprache / Language">
-    <button type="button" data-set-lang="de" aria-pressed="true">DE</button>
-    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-set-lang="de" aria-pressed="false">DE</button>
+    <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
   </div>
 </header>
 
+<!--
+  START PAGE: Discover the stations
+  How to edit: change only the text between the tags.
+-->
+
 <main>
-  <section class="section">
-    <h1>
-      <span lang="de">Mehr als Tiere</span>
-      <span lang="en">Beyond the Animals</span>
-    </h1>
-    <p lang="de">Entdecke die versteckten Ökosystemleistungen im Tierpark Zittau.</p>
-    <p lang="en">Discover the hidden ecosystem services at Tierpark Zittau.</p>
-    <p>
-      <a class="button" href="#" data-link="site1">
-        <span lang="de">Zur Startseite des Projekts</span>
-        <span lang="en">Go to the project start page</span>
-      </a>
-    </p>
+  <section class="hero">
+    <p class="eyebrow" lang="en">Tierpark Zittau</p>
+    <h1 class="title" lang="en" style="font-size: 40px; line-height: 46px">Discover hidden ecosystem services and collect postcards!</h1>
+    <p lang="en">At six stations, you can learn more about ecosystem services. Each station shows a service that fits its place. Answer the quiz at each station. How many postcards can you collect?</p>
+    <svg class="hills" aria-hidden="true" viewBox="0 0 390 90" preserveAspectRatio="none">
+      <circle cx="70" cy="34" r="20" fill="#fdea68"></circle>
+      <path d="M0 90 C 80 30, 170 30, 250 90 Z" fill="#74b5b1"></path>
+      <path d="M160 90 C 240 40, 340 40, 390 70 L 390 90 Z" fill="#569292"></path>
+    </svg>
   </section>
 
-  <!-- List of stations: add a line for each new station -->
-  <section class="section">
-    <h2>
-      <span lang="de">Die Stationen</span>
-      <span lang="en">The locations</span>
-    </h2>
-    <div class="links">
-      <a href="station-4/" data-keep-lang>
-        <span lang="de">Standort 4: Der Waldhang</span>
-        <span lang="en">Location 4: The wooded slope</span>
+  <section class="section" id="stationen">
+    <h2 class="heading" lang="en">The stations</h2>
+    <div class="tiles">
+      <a class="tile" href="station-1/" data-keep-lang>
+        <span class="tile-img"><img src="assets/img/station-1/foto.jpg" alt="" loading="lazy"><span class="tile-num" aria-hidden="true">1</span></span>
+        <span class="tile-text"><span class="tile-title" lang="en">Storing carbon</span><span class="tile-place" lang="en">Station 1 · Old trees</span></span>
+      </a>
+      <a class="tile" href="station-2/" data-keep-lang>
+        <span class="tile-img"><img src="assets/img/station-2/foto.jpg" alt="" loading="lazy"><span class="tile-num" aria-hidden="true">2</span></span>
+        <span class="tile-text"><span class="tile-title" lang="en">Being active in nature</span><span class="tile-place" lang="en">Station 2 · Festwiese</span></span>
+      </a>
+      <a class="tile" href="station-3/" data-keep-lang>
+        <span class="tile-img"><img src="assets/img/station-3/foto.jpg" alt="" loading="lazy"><span class="tile-num" aria-hidden="true">3</span></span>
+        <span class="tile-text"><span class="tile-title" lang="en">Holding the soil</span><span class="tile-place" lang="en">Station 3 · Wooded slope</span></span>
+      </a>
+      <a class="tile" href="station-4/" data-keep-lang>
+        <span class="tile-img"><img src="assets/img/station-4/foto.jpg" alt="" loading="lazy"><span class="tile-num" aria-hidden="true">4</span></span>
+        <span class="tile-text"><span class="tile-title" lang="en">Soaking up rain</span><span class="tile-place" lang="en">Station 4 · Swamp forest and pond</span></span>
+      </a>
+      <a class="tile" href="station-5/" data-keep-lang>
+        <span class="tile-img"><img src="assets/img/station-5/foto.jpg" alt="" loading="lazy"><span class="tile-num" aria-hidden="true">5</span></span>
+        <span class="tile-text"><span class="tile-title" lang="en">Safe homes for wildlife</span><span class="tile-place" lang="en">Station 5 · Dead wood</span></span>
+      </a>
+      <a class="tile" href="station-6/" data-keep-lang>
+        <span class="tile-img"><img src="assets/img/station-6/foto.jpg" alt="" loading="lazy"><span class="tile-num" aria-hidden="true">6</span></span>
+        <span class="tile-text"><span class="tile-title" lang="en">Cooling the air</span><span class="tile-place" lang="en">Station 6 · Deer forest</span></span>
       </a>
     </div>
   </section>
+
+  <section class="section">
+    <h2 class="heading" lang="en">How it works</h2>
+    <div class="map"><img src="assets/img/karte.jpg" alt="Map of Tierpark Zittau with the six stations" data-alt-en="Map of Tierpark Zittau with the six stations"></div>
+    <ol class="steps"><li><span class="num" aria-hidden="true">1</span><span lang="en">Find the six stations in the Tierpark. The map shows you where they are.</span></li><li><span class="num" aria-hidden="true">2</span><span lang="en">Scan the QR code at the station.</span></li><li><span class="num" aria-hidden="true">3</span><span lang="en">Read what nature does for us there, and answer the quiz.</span></li><li><span class="num" aria-hidden="true">4</span><span lang="en">Download the station&#x27;s postcard. Collect all six!</span></li></ol>
+    <p lang="en" style="color: var(--ink-muted)">You can start at any station, in any order.</p>
+  </section>
 </main>
 
+<nav class="nav-links">
+  <a href="#" data-link="site0"><span lang="en">What are ecosystem services? About the project</span><span class="arrow" aria-hidden="true">→</span></a>
+</nav>
+
 <footer>
-  <span lang="de">Mehr als Tiere · Ein Studierendenprojekt am IHI Zittau der TU Dresden für den Tierpark Zittau</span>
-  <span lang="en">Mehr als Tiere · A student project at IHI Zittau, TU Dresden, for Tierpark Zittau</span>
+  <p lang="en">Mehr als Tiere · A student project at IHI Zittau, TU Dresden, for Tierpark Zittau</p>
 </footer>
 
-<script src="assets/station.js"></script>
+</div>
+<script src="./assets/station.js"></script>
 </body>
 </html>

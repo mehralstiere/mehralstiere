@@ -1,48 +1,59 @@
 # Mehr als Tiere / Beyond the Animals
 
-Station pages for the student project *Mehr als Tiere* (IHI Zittau, TU Dresden) at Tierpark Zittau.
-Visitors scan a QR code at a location, read about a hidden ecosystem service, answer a quiz and download a postcard.
+Website for the student project *Mehr als Tiere* (IHI Zittau, TU Dresden) at Tierpark Zittau.
+Visitors scan a QR code at a station, read about a hidden ecosystem service, answer a quiz and download a postcard.
 
-Live site: https://mehralstiere.github.io/mehralstiere/ 
+Live site: https://mehralstiere.github.io
 
 ## Where things are
 
 | What | File |
 |---|---|
-| Station 4 (wooded slope): texts and quiz | `station-4/index.html` |
-| Station 4: postcard page | `station-4/postkarte/index.html` |
-| Photos | `assets/img/station-4/` |
-| Postcards | `assets/postcards/` |
-| Link to the project start page (site 1, TUD) | `assets/station.js`, line `var SITE1_URL = ...` |
-| Colours and layout for all pages | `assets/style.css` |
+| Start page: Discover the stations | `index.html` |
+| Station 1 to 6: texts and quiz | `station-1/index.html` … `station-6/index.html` |
+| Postcard page of each station | `station-1/postkarte/index.html` … |
+| Station photos | `assets/img/station-1/foto.jpg` … |
+| Map on the start page | `assets/img/karte.jpg` |
+| Postcards (3 per station) | `assets/postcards/station-1-1.jpg` … `station-6-3.jpg` |
+| Colours, fonts and layout | `assets/style.css` |
+| Language switch, quiz, postcard carousel | `assets/station.js` |
+| Fonts (DM Sans, DM Serif Display, DM Serif Text, SIL Open Font License) | `assets/fonts/` |
 
 Each station has its own folder. The folder name is the web address:
-`station-4/` → https://mehralstiere.github.io/station-4/
+`station-3/` → https://mehralstiere.github.io/station-3/
 
 ## How to change a text
 
-1. Open the file on github.com, for example `station-4/index.html`.
-2. Click the pencil icon (Edit) at the top right.
-3. Change only the words between the tags. Every text appears twice:
-   `lang="de"` is German, `lang="en"` is English. Change both.
-4. Scroll down and click **Commit changes**.
-5. After 1 to 2 minutes the website shows the new text.
+1. Open the file on github.com, for example `station-3/index.html`.
+2. Click the pencil icon (Edit).
+3. Change only the words between the tags. Do not delete the `<` `>` tags or the quotation marks.
+4. Click **Commit changes**. After 1 to 2 minutes the website shows the new text.
 
-Do not delete the `<` `>` tags or the quotation marks around attributes.
+## How to add the German version
 
-## How to change a photo or postcard
+Next to each English text, add the same tag with `lang="de"` and the German text, for example:
 
-1. Open the folder (for example `assets/postcards/`).
-2. Click **Add file → Upload files** and upload the new image with **the same file name** as the old one.
-3. Click **Commit changes**.
+```html
+<p lang="en">Do you see the pile of dead wood?</p>
+<p lang="de">Siehst du den Haufen aus totem Holz?</p>
+```
 
-## How to add a new station
+As soon as a page has German text, the DE / EN switch appears and German becomes the default.
+English is then reached with `?lang=en` at the end of the address.
 
-1. Copy the folder `station-4` (open each file, copy the text, and create the new file under `station-5/index.html` and `station-5/postkarte/index.html`).
-2. Change the texts, the quiz and the image names.
-3. Add a line for the new station in `index.html`.
+## How to change a photo, the map or a postcard
 
-## Privacy
+Upload the new image with **the same file name** as the old one (Add file → Upload files → Commit changes).
 
-The site stores nothing and collects nothing: no cookies, no tracking, no external fonts or scripts.
-The language switch only adds `?lang=en` to the web address.
+- Station photos: landscape, about 1200 × 900 pixels, JPG.
+- Postcards: A6 portrait, 1240 × 1748 pixels, JPG, ideally under 1 MB.
+
+## Link to the project page on the TU Dresden website
+
+The project introduction (Site 0) is on the TU Dresden website. Open `assets/station.js` and paste its
+address into the line `var SITE0_URL = "";`. The "What are ecosystem services?" links then point there.
+While the line is empty, those links are hidden.
+
+## Data
+
+The site is plain HTML, CSS and JavaScript. It sets no cookies, stores nothing and loads nothing from other servers.
