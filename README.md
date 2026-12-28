@@ -3,7 +3,7 @@
 Website for the student project *Mehr als Tiere* (IHI Zittau, TU Dresden) at Tierpark Zittau.
 Visitors scan a QR code at a station, read about a hidden ecosystem service, answer a quiz and download a postcard.
 
-Live site: https://mehralstiere.github.io
+Live site: https://mehralstiere.github.io/mehralstiere/
 
 ## Where things are
 
@@ -19,8 +19,6 @@ Live site: https://mehralstiere.github.io
 | Language switch, quiz, postcard carousel | `assets/station.js` |
 | Fonts (DM Sans, DM Serif Display, DM Serif Text, SIL Open Font License) | `assets/fonts/` |
 
-Each station has its own folder. The folder name is the web address:
-`station-3/` → https://mehralstiere.github.io/station-3/
 
 ## How to change a text
 
